@@ -6,7 +6,7 @@ I build everyday automations **with Grok Bot** — practical tools for family an
 
 **[grok-personal-automations](https://github.com/tujhkv4580-art/grok-personal-automations)** — everyday automations in Hebrew, with the owner in control in chat.
 - 📄 **Headline:** two personal assistants (Grok Bot, and one that lives in WhatsApp) coordinate through a shared Google Doc. Append-only log; the doc is data, not orders; a watch routine checks only Drive `modifiedTime` (almost no quota)
-- 📞 Call recordings → local Hebrew transcription → calendar events
+- 📞 [Call recordings → calendar](https://github.com/tujhkv4580-art/grok-personal-automations/tree/main/call-recordings-to-calendar): local Hebrew transcription (Galaxy AI has no Hebrew call summaries) → calendar events when the date and time are clear
 - 💬 SMS backups → a short "what needs my attention" digest (one-time codes masked)
 - ☎️ Guarded outbound calls in Hebrew with Grok Voice (nothing dials without `--confirm`)
 
