@@ -9,6 +9,10 @@ I build everyday automations **with Grok Bot** — practical tools for family an
 - 💬 SMS backups → a short "what needs my attention" digest (one-time codes masked)
 - ☎️ Guarded outbound calls in Hebrew with Grok Voice (nothing dials without `--confirm`)
 
+### More projects
+- **[android-agent-bridge](https://github.com/tujhkv4580-art/android-agent-bridge)**: a safe bridge between an AI agent and your Android phone. SMS goes to a webhook, and an allowlisted accessibility action API asks for approval on the phone before anything that books, cancels, pays or sends *(early scaffold)*
+- **[hebrew-agent-toolkit](https://github.com/tujhkv4580-art/hebrew-agent-toolkit)**: Hebrew and Israeli helpers for agents: OTP masking, phone numbers, dates, RTL fixes
+
 ### How I work
 - Grok Bot routines triggered by new files in Google Drive
 - Human in the loop: the bot reads and suggests, I approve anything that sends, buys, deletes or dials
